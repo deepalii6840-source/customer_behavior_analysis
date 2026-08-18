@@ -7,7 +7,7 @@ Identify important customer and product trends.
 Use SQL to answer business questions.
 Create an interactive Power BI dashboard.
 2) Tools & Technologies
-Python – Pandas, Matplotlib, Seaborn
+Python – Pandas, Matplotlib, Postgre
 SQL – Data analysis and business queries
 Power BI – Dashboard and visualization
 Jupyter Notebook – EDA
